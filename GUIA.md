@@ -2,7 +2,7 @@
 
 ## Guía paso a paso replicable, con límites medidos
 
-**Resumen en inglés:** A free cloud machine (4 vCPU, 8 GiB RAM, 20 GiB disk) ran a Spanish-speaking agent that built an article-by-article corpus of El Salvador's laws, from 1,201 to 8,233 hash-verified records in one week (December 22–29, 2026). The machine was never the bottleneck; free model providers were. This guide shows the exact method: verified official source, raw file kept, closing script with a guard, one single command, and verification on disk, never from the agent's own summary.
+**Resumen en inglés:** A free InstaBox cloud machine (4 vCPU, 8 GiB RAM, 20 GiB disk) ran Hermes, a Spanish-speaking agent using a free DeepSeek model via CrowLLM with low reasoning, that built an article-by-article corpus of El Salvador's laws, from 1,201 to 8,233 records in the index in one week (December 22–29, 2026). The machine was never the bottleneck; free model providers were. This guide shows the exact method: verified official source, raw file kept, closing script with a guard, one single command, and verification on disk, never from the agent's own summary.
 
 La demo fue un proyecto real, no un ejemplo de juguete: construir un corpus por artículo de las leyes de El Salvador para un sistema de consulta con citas. Cada registro lleva texto, contexto de estructura, fuente oficial, fecha de extracción y hash SHA-256 en un índice maestro. El crudo oficial en PDF y texto se guarda comprimido por ley, y cada tanda deja su bitácora.
 
@@ -10,13 +10,13 @@ Resultado de la semana, verificado en disco tras cada corrida: el corpus creció
 
 ## Paso 1. Crear la máquina gratuita y anotar sus límites
 
-Creá la máquina gratuita y anotá antes de empezar: **4 vCPU, 8 GiB de RAM, disco de 20 GiB y autosuspensión a los 30 minutos ociosa**.
+Creá la máquina gratuita de InstaBox y anotá antes de empezar: **4 vCPU, 8 GiB de RAM, disco de 20 GiB y autosuspensión a los 30 minutos ociosa**.
 
 Ese último dato manda en todo el diseño: no hay trabajo autónomo de noche. El avance ocurre en sesiones programadas, con revisiones cada 8 horas (6:00 a. m., 2:00 p. m. y 10:00 p. m. en esta demo). Si tu plan necesita un agente que trabaje solo mientras dormís, esta máquina gratuita no lo prueba.
 
 ## Paso 2. Configurar el agente sin exponer llaves
 
-Instalá y configurá el agente en español con un modelo gratuito y **reasoning low**. En esta demo, reasoning none cortaba las corridas; low funcionó.
+Instalá y configurá Hermes en español con un modelo DeepSeek gratuito vía CrowLLM y **razonamiento bajo**. En esta demo, reasoning none cortaba las corridas; low funcionó.
 
 Las llaves nunca van pegadas en la guía, en el repo ni en las capturas. Guardalas en variables de entorno o en el registro seguro que ofrezca tu proveedor, y referite a ellas por nombre. Si una captura muestra una llave, esa captura no se publica.
 
@@ -127,4 +127,4 @@ Antes de tocar una ley real, corré la demo incluida: `python3 scripts/cerrar_ta
 
 ## Conclusión
 
-Una máquina gratuita en la nube sostiene trabajo real y largo, 8,233 artículos verificados por hash en una semana, si el agente trabaja con guion estrecho y verificación externa. No promete un agente que trabaja solo, y mostrar eso claro vale más que prometerlo.
+Una máquina gratuita en la nube sostiene trabajo real y largo, 8,233 registros en el índice en una semana, si el agente trabaja con guion estrecho y verificación externa. No promete un agente que trabaja solo, y mostrar eso claro vale más que prometerlo.
