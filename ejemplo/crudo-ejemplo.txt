@@ -1,0 +1,13 @@
+TEXTO DE EJEMPLO SINTÉTICO. Esto no es una ley real ni reproduce ninguna ley vigente. Sirve solo para correr la demo y comprobar que el script de cierre extrae artículos, respeta sufijos, no cuenta referencias internas como artículos y aborta cuando la secuencia no calza.
+
+LEY DE EJEMPLO SINTÉTICA
+
+Art. 1.- Objeto. La presente ley de ejemplo regula el registro ordenado de infor-
+mación pública de muestra, con el único fin de probar la extracción por artículo. Cada registro deberá conservar su texto, su fuente y su fecha de extracción.
+
+Art. 2.- Registro. El registro de ejemplo se llevará por artículo, en orden, sin omitir sufijos ni artículos derogados.
+Art. 2 de esta Ley deberá leerse junto con el artículo anterior. Esta línea es una referencia interna de ejemplo y no debe contarse como un artículo nuevo.
+
+Art. 2-A.- Verificación. Antes de cerrar una tanda se comprobará la secuencia completa de artículos contra la secuencia esperada. Si la secuencia no calza, la tanda se aborta sin tocar el índice.
+
+Art. 3.- DEROGADO.
