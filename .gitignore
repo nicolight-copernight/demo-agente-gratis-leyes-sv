@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+wallet.json
+*.key
+*.pem
+*credencial*
+*credentials*
+*secret*
+*secreto*
+__pycache__/
+*.pyc
+salida-demo/
