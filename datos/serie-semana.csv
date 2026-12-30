@@ -1,0 +1,17 @@
+fecha_cst,registros,bytes_corpus,nota,estado
+2026-12-24 06:00,1201,,Constitución 274 + Código Penal 419 + Código Procesal Penal 505 + 3 reformas,semana_demo
+2026-12-24 22:00,1290,25125073,+ Ley de Procedimientos Constitucionales 89,semana_demo
+2026-12-25 06:00,1328,25600658,+ Ley contra el Crimen Organizado 38 (sufijos con guion),semana_demo
+2026-12-25 14:00,1328,25615218,Tanda 5 no ejecutó en 8 intentos (proveedores gratis),semana_demo
+2026-12-25 22:00,1406,25728578,+ Ley de Drogas 78; corrida buena 1:26; RSS 129440 KB,semana_demo
+2026-12-26 06:00,1502,25906181,+ Ley de Armas 95+1; primer intento abortó por guard de secuencia,semana_demo
+2026-12-26 14:00,1788,28393961,+ Ley Penitenciaria 177+1 y Ley de Extinción de Dominio 107+1,semana_demo
+2026-12-26 22:00,4057,35495776,+ Código Civil 2267+2,semana_demo
+2026-12-27 06:00,4770,39600597,+ Código Procesal Civil y Mercantil 711+2,semana_demo
+2026-12-27 14:00,5412,43443957,+ Código de Trabajo 640+2,semana_demo
+2026-12-27 22:00,5819,49492918,+ Código de Familia 405+2; defecto de sufijos corregido,semana_demo
+2026-12-28 06:00,6158,53648735,+ Código Tributario 337+2,semana_demo
+2026-12-28 14:00,7763,62160973,+ Código de Comercio 1603+2; enumeraciones pegadas corregidas (841 conteos),semana_demo
+2026-12-28 22:00,7763,62199442,Tanda 14 falló 4 veces por 429 sin tocar archivos,semana_demo
+2026-12-29 06:00,8233,66137744,+ Código Municipal 169+2 y Código Electoral 297+2; cierre de la semana demo,semana_demo
+2026-12-29 14:00,8372,70028842,Tanda 15,posterior_fuera_de_la_foto_semanal
